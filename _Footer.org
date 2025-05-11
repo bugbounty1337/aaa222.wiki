@@ -8,7 +8,7 @@ aaa
 
 [[//javascript:alert(1)][//javascript:alert(1)]]
 
-
+[[//bolsonaro.cc/test.svg]]
 
 
 
