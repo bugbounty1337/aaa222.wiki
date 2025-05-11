@@ -4,6 +4,9 @@ aaa
 
 
 
+[[//google.com][//google.com]]
+
+[[//javascript:alert(1)][//javascript:alert(1)]]
 
 
 
