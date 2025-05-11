@@ -1,2 +1,2 @@
 Welcome to the aaa222 wiki!
-[aa](javascript:alert(1))
+![https://bolsonaro.cc/test.svg](https://bolsonaro.cc/test.svg)
