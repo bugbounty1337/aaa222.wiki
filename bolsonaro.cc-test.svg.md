@@ -1,1 +1,1 @@
-![//bolsonaro.cc/test.svg](//bolsonaro.cc/test.svg)
+[";alert(0);//](";alert(0);//)
